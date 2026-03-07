@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenClaw — はじめ方ガイド</title>
+  <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">
+  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  <style>
+    .guide-hero {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      color: white;
+      padding: 120px 0 80px 0;
+      text-align: center;
+    }
+
+    .guide-hero h1 {
+      font-size: 48px;
+      margin-bottom: 16px;
+      letter-spacing: 2px;
+    }
+
+    .guide-hero .subtitle {
+      font-size: 20px;
+      opacity: 0.75;
+      margin-bottom: 40px;
+    }
+
+    .guide-hero .claw-icon {
+      font-size: 64px;
+      margin-bottom: 24px;
+      display: block;
+    }
+
+    .steps-wrapper {
+      padding: 80px 0;
+      background-color: #f7f7f7;
+    }
+
+    .steps-wrapper .container {
+      max-width: 860px;
+    }
+
+    .step {
+      background: white;
+      border-radius: 12px;
+      padding: 40px;
+      margin-bottom: 32px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      display: flex;
+      align-items: flex-start;
+      gap: 28px;
+    }
+
+    .step-number {
+      background: linear-gradient(135deg, #0f3460, #e94560);
+      color: white;
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      font-weight: bold;
+      flex-shrink: 0;
+    }
+
+    .step-content h3 {
+      font-size: 22px;
+      color: #1a1a2e;
+      margin: 0 0 12px 0;
+    }
+
+    .step-content p {
+      color: #5f5d60;
+      line-height: 1.8;
+      margin: 0 0 16px 0;
+    }
+
+    .step-content code {
+      background: #f0f0f0;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 12px 18px;
+      display: block;
+      font-family: monospace;
+      font-size: 14px;
+      color: #333;
+      margin-top: 12px;
+    }
+
+    .tip {
+      background: #e8f5e9;
+      border-left: 4px solid #5dca88;
+      border-radius: 0 8px 8px 0;
+      padding: 12px 16px;
+      margin-top: 12px;
+      font-size: 14px;
+      color: #2e7d32;
+    }
+
+    .tip .fa {
+      margin-right: 6px;
+    }
+
+    .features-wrapper {
+      padding: 80px 0;
+      background: white;
+      text-align: center;
+    }
+
+    .features-wrapper .container {
+      max-width: 960px;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      margin-top: 48px;
+    }
+
+    .feature-card {
+      background: #f7f7f7;
+      border-radius: 12px;
+      padding: 32px 24px;
+      text-align: center;
+    }
+
+    .feature-card .icon {
+      font-size: 36px;
+      margin-bottom: 16px;
+      color: #0f3460;
+    }
+
+    .feature-card h4 {
+      font-size: 18px;
+      color: #1a1a2e;
+      margin: 0 0 10px 0;
+    }
+
+    .feature-card p {
+      font-size: 14px;
+      color: #5f5d60;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .cta-wrapper {
+      background: linear-gradient(135deg, #0f3460, #e94560);
+      color: white;
+      padding: 80px 0;
+      text-align: center;
+    }
+
+    .cta-wrapper h2 {
+      font-size: 32px;
+      margin-bottom: 16px;
+    }
+
+    .cta-wrapper p {
+      font-size: 18px;
+      opacity: 0.85;
+      margin-bottom: 36px;
+    }
+
+    .btn-start {
+      background: white;
+      color: #0f3460;
+      font-weight: bold;
+      font-size: 18px;
+      padding: 16px 48px;
+      border-radius: 8px;
+      display: inline-block;
+      transition: all 0.3s;
+    }
+
+    .btn-start:hover {
+      background: #f0f0f0;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .section-heading h2 {
+      font-size: 32px;
+      color: #1a1a2e;
+      font-weight: normal;
+      margin-bottom: 12px;
+    }
+
+    .section-heading p {
+      font-size: 16px;
+      color: #5f5d60;
+    }
+
+    header .header-left a {
+      color: white;
+      font-weight: bold;
+      font-size: 18px;
+      line-height: 65px;
+      display: block;
+    }
+
+    @media (max-width: 750px) {
+      .guide-hero h1 { font-size: 32px; }
+      .step { flex-direction: column; }
+      .features-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="header-left">
+        <a href="index.html">OpenClaw</a>
+      </div>
+      <div class="header-right">
+        <a href="index.html">ホーム</a>
+        <a href="guide.html" class="login">はじめ方</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <div class="guide-hero">
+    <div class="container">
+      <span class="claw-icon">🤖</span>
+      <h1>OpenClaw へようこそ</h1>
+      <p class="subtitle">Personal AI Assistant — あなただけの AI アシスタントを始めましょう</p>
+      <a href="#step1" class="btn login" style="padding: 14px 40px; font-size: 16px;">
+        <span class="fa fa-play"></span> 今すぐ始める
+      </a>
+    </div>
+  </div>
+
+  <!-- Steps -->
+  <div class="steps-wrapper" id="step1">
+    <div class="container">
+      <div class="section-heading">
+        <h2>はじめ方 — 3ステップで完了</h2>
+        <p>簡単なセットアップで、すぐに AI アシスタントを使い始められます</p>
+      </div>
+
+      <!-- Step 1 -->
+      <div class="step">
+        <div class="step-number">1</div>
+        <div class="step-content">
+          <h3>アカウントを作成する</h3>
+          <p>OpenClaw を使用するには、まず無料アカウントを作成してください。メールアドレスと任意のパスワードで登録できます。</p>
+          <ol style="color:#5f5d60; line-height:1.9;">
+            <li>「新規登録」ボタンをクリック</li>
+            <li>メールアドレス・パスワードを入力</li>
+            <li>確認メールのリンクをクリックして認証完了</li>
+          </ol>
+          <div class="tip">
+            <span class="fa fa-lightbulb-o"></span>
+            <strong>ヒント:</strong> Google または GitHub アカウントでもすぐにログインできます。
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="step">
+        <div class="step-number">2</div>
+        <div class="step-content">
+          <h3>API キーを設定する</h3>
+          <p>OpenClaw は Anthropic の Claude API を使用しています。動作させるには API キーが必要です。</p>
+          <ol style="color:#5f5d60; line-height:1.9;">
+            <li><a href="https://console.anthropic.com/" target="_blank" style="color:#0f3460;">Anthropic Console</a> にアクセス</li>
+            <li>「API Keys」メニューから新しいキーを作成</li>
+            <li>OpenClaw の設定画面にキーを貼り付ける</li>
+          </ol>
+          <code>ANTHROPIC_API_KEY=sk-ant-api03-xxxxxxxxxxxxxxxxxxxxxxxxxxxx</code>
+          <div class="tip">
+            <span class="fa fa-lock"></span>
+            <strong>セキュリティ:</strong> API キーは絶対に公開しないでください。<code>.env</code> ファイルを使用し、<code>.gitignore</code> に追加することを強く推奨します。
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="step">
+        <div class="step-number">3</div>
+        <div class="step-content">
+          <h3>アシスタントと会話を始める</h3>
+          <p>セットアップが完了したら、チャット画面でアシスタントに話しかけてみましょう。日本語で自然に質問できます。</p>
+          <ol style="color:#5f5d60; line-height:1.9;">
+            <li>ダッシュボードから「新しい会話」を開始</li>
+            <li>テキストボックスにメッセージを入力して送信</li>
+            <li>アシスタントからの返答を確認する</li>
+          </ol>
+          <div class="tip">
+            <span class="fa fa-commenting"></span>
+            <strong>試してみよう:</strong> 「今日の天気はどうですか？」「Pythonのコードを書いて」など、何でも聞いてみましょう。
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Features -->
+  <div class="features-wrapper">
+    <div class="container">
+      <div class="section-heading">
+        <h2>OpenClaw でできること</h2>
+        <p>あなたの日常をサポートする多彩な機能</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="icon"><span class="fa fa-comments"></span></div>
+          <h4>自然な会話</h4>
+          <p>日本語・英語を含む多言語に対応。まるで人と話すような自然な対話が可能です。</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon"><span class="fa fa-code"></span></div>
+          <h4>コード生成・レビュー</h4>
+          <p>プログラミングの質問、コードの生成、バグの修正など、開発作業を強力にサポートします。</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon"><span class="fa fa-file-text"></span></div>
+          <h4>文章作成・要約</h4>
+          <p>メール、レポート、ブログ記事の作成から、長い文章の要約まで幅広く対応します。</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon"><span class="fa fa-search"></span></div>
+          <h4>情報収集・分析</h4>
+          <p>複雑なデータの分析や、特定のトピックについての詳細な調査をお手伝いします。</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon"><span class="fa fa-history"></span></div>
+          <h4>会話履歴の保存</h4>
+          <p>過去の会話を保存・検索できるので、いつでも続きから始めることができます。</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon"><span class="fa fa-cog"></span></div>
+          <h4>カスタマイズ</h4>
+          <p>アシスタントの名前・口調・専門分野をカスタマイズして、あなただけの AI に育てましょう。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-wrapper">
+    <div class="container">
+      <h2>さっそく始めてみましょう！</h2>
+      <p>無料でアカウントを作成して、あなただけの AI アシスタントを体験してください。</p>
+      <a href="#" class="btn-start">
+        <span class="fa fa-rocket"></span> 無料で始める
+      </a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container" style="text-align:center;">
+      <p style="font-size:20px; font-weight:bold; color:#1a1a2e;">🤖 OpenClaw</p>
+      <p>Personal AI Assistant — Powered by Claude</p>
+    </div>
+  </footer>
+
+</body>
+</html>
