@@ -1,0 +1,47 @@
+{
+  "threads_api": {
+    "base_url": "https://graph.threads.net/v1.0",
+    "user_id": "${THREADS_USER_ID}",
+    "access_token": "${THREADS_ACCESS_TOKEN}"
+  },
+  "anthropic": {
+    "model": "claude-opus-4-6",
+    "max_tokens": 2048
+  },
+  "youtube": {
+    "api_key": "${YOUTUBE_API_KEY}"
+  },
+  "posting": {
+    "max_per_day": 10,
+    "min_interval_hours": 1,
+    "time_slots": [
+      "08:00", "10:00", "12:00", "14:00", "16:00",
+      "18:00", "20:00", "22:00", "23:30", "01:00"
+    ],
+    "quality_threshold": 7.0,
+    "similarity_threshold": 0.85,
+    "recent_pattern_avoid": 3,
+    "recent_theme_avoid": 3,
+    "posts_per_batch": 10,
+    "max_rewrites": 2
+  },
+  "safety": {
+    "kill_switch_file": "data/KILL_SWITCH",
+    "max_consecutive_errors": 3,
+    "error_notification_enabled": true
+  },
+  "paths": {
+    "knowledge_dir": "knowledge",
+    "data_dir": "data",
+    "logs_dir": "logs"
+  },
+  "affiliate": {
+    "links": {
+      "agent_a": "${AFFILIATE_LINK_AGENT_A}",
+      "agent_b": "${AFFILIATE_LINK_AGENT_B}",
+      "skill_up": "${AFFILIATE_LINK_SKILL_UP}"
+    },
+    "auto_place_in_comment": true,
+    "pr_disclosure_text": "※PR・広告"
+  }
+}

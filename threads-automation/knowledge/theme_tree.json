@@ -1,0 +1,70 @@
+{
+  "themes": [
+    {
+      "id": "job_change_prep",
+      "name": "転職準備",
+      "weight": 0.25,
+      "subtopics": [
+        {"id": "self_analysis", "name": "自己分析", "keywords": ["強み", "弱み", "価値観", "キャリアの棚卸し"]},
+        {"id": "resume", "name": "履歴書・職務経歴書", "keywords": ["書き方", "NGな書き方", "通過率", "添削"]},
+        {"id": "timing", "name": "転職タイミング", "keywords": ["転職するべき時期", "タイミング見極め", "何歳まで", "年齢制限"]},
+        {"id": "skill_up", "name": "スキルアップ", "keywords": ["資格", "副業", "ポートフォリオ", "市場価値"]},
+        {"id": "market_value", "name": "市場価値の把握", "keywords": ["年収相場", "需要のある職種", "希少スキル"]}
+      ]
+    },
+    {
+      "id": "interview",
+      "name": "面接攻略",
+      "weight": 0.25,
+      "subtopics": [
+        {"id": "common_questions", "name": "よくある質問対策", "keywords": ["転職理由", "自己PR", "志望動機", "強み弱み"]},
+        {"id": "reverse_questions", "name": "逆質問", "keywords": ["面接官への質問", "印象に残る逆質問", "NG逆質問"]},
+        {"id": "first_interview", "name": "一次面接", "keywords": ["一次面接突破", "準備", "服装", "マナー"]},
+        {"id": "final_interview", "name": "最終面接", "keywords": ["最終面接", "役員面接", "内定獲得", "落ちる理由"]},
+        {"id": "fail_reasons", "name": "落ちる理由", "keywords": ["面接落ちる", "不合格", "改善点", "フィードバック"]}
+      ]
+    },
+    {
+      "id": "salary",
+      "name": "年収交渉",
+      "weight": 0.15,
+      "subtopics": [
+        {"id": "negotiation_timing", "name": "交渉タイミング", "keywords": ["内定後", "オファー面談", "いつ言う", "タイミング"]},
+        {"id": "fail_patterns", "name": "失敗パターン", "keywords": ["失敗した", "断られた", "後悔", "NGな言い方"]},
+        {"id": "success_cases", "name": "成功事例", "keywords": ["年収アップ成功", "100万増", "交渉術", "実体験"]},
+        {"id": "how_to_negotiate", "name": "交渉の進め方", "keywords": ["具体的な言い方", "スクリプト", "根拠の示し方"]}
+      ]
+    },
+    {
+      "id": "agent",
+      "name": "エージェント活用",
+      "weight": 0.15,
+      "subtopics": [
+        {"id": "how_to_choose", "name": "選び方", "keywords": ["おすすめ", "比較", "どれがいい", "口コミ"]},
+        {"id": "inside_story", "name": "裏側・注意点", "keywords": ["ノルマ", "囲い込み", "利益相反", "注意すべき点"]},
+        {"id": "how_to_use", "name": "活用法", "keywords": ["うまく使う方法", "複数使い", "情報収集", "担当者の見極め"]}
+      ]
+    },
+    {
+      "id": "workplace",
+      "name": "職場環境",
+      "weight": 0.1,
+      "subtopics": [
+        {"id": "black_company", "name": "ブラック企業見分け方", "keywords": ["見分け方", "危険サイン", "口コミ", "面接で見抜く"]},
+        {"id": "relationships", "name": "職場の人間関係", "keywords": ["上司", "同僚", "パワハラ", "人間関係で転職"]},
+        {"id": "post_change_regret", "name": "転職後の後悔", "keywords": ["後悔した", "失敗談", "こんなはずじゃ", "転職しなければよかった"]}
+      ]
+    },
+    {
+      "id": "career_strategy",
+      "name": "キャリア戦略",
+      "weight": 0.1,
+      "subtopics": [
+        {"id": "20s", "name": "20代の転職", "keywords": ["20代", "第二新卒", "若手", "ポテンシャル採用"]},
+        {"id": "30s", "name": "30代の転職", "keywords": ["30代", "即戦力", "管理職", "スペシャリスト"]},
+        {"id": "career_change", "name": "未経験転職", "keywords": ["未経験", "異業種", "異職種", "スキルなし転職"]},
+        {"id": "income_up", "name": "年収アップ方法", "keywords": ["年収アップ", "給与交渉", "高年収", "外資系"]}
+      ]
+    }
+  ]
+}
