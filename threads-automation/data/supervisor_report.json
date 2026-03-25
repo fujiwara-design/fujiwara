@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-03-25T07:30:45.328244",
+  "status": "WARNING",
+  "critical_issues": [],
+  "warnings": [
+    "キューが空です。writerを実行してください。",
+    "本日残り10スロットありますがキューが空です"
+  ],
+  "schedule": {
+    "date": "2026-03-25",
+    "posted_today": 0,
+    "failed_today": 0,
+    "queued": 0,
+    "remaining_slots": 10
+  },
+  "queue": {
+    "total_in_queue": 0,
+    "queued": 0,
+    "is_empty": true
+  },
+  "errors": {}
+}
